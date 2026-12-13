@@ -1,0 +1,32 @@
+{
+  "personal": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "phone": "0000000000",
+    "location": "Your City, India",
+    "summary": "Computer Science student interested in Cloud Computing and Software Development."
+  },
+  "experience": [
+    {
+      "job_title": "Student Project Developer",
+      "company": "Academic Projects",
+      "description": "Developed Python and cloud security projects."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "Your College",
+      "status": "Pursuing"
+    }
+  ],
+  "skills": [
+    "Python",
+    "Cloud Computing",
+    "AWS",
+    "Cyber Security",
+    "HTML",
+    "CSS",
+    "MySQL"
+  ]
+}
